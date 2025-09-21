@@ -1,0 +1,110 @@
+/* Body and font */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    /* Add a dark overlay on the background image */
+    background: 
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+        url("/images/aboutbg.jpg") no-repeat center center fixed;
+    background-size: cover;
+    color: white; /* ensures text is visible */
+}
+
+/* Sticky header */
+header {
+    background-color: #004080;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between; /* keeps logo left, nav right */
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+header h1 {
+    margin: 0;
+    font-size: 22px;
+}
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    padding: 10px 20px;
+    transition: color 0.3s, font-weight 0.3s;
+}
+
+nav a.active {
+    color: orange; /* active page color */
+    font-weight: bold;
+    background-color: #f0f0f0;
+}
+
+nav a:hover {
+    color: #ff6600;
+}
+
+/* HERO / WELCOME SECTION */
+.hero {
+    flex: 1;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 48px;
+    margin: 0 0 20px 0;
+}
+
+.hero p {
+    font-size: 22px;
+    font-style: italic;
+}
+
+/* QUOTES SECTION */
+.about {
+    padding: 50px 20px;
+    text-align: center;
+    
+}
+
+.about .lines {
+    font-size: 24px;
+    font-style: italic;
+    margin-bottom: 30px;
+    color: #ffffff;
+    max-width: 800px;
+    margin-left: 50px;
+    margin-right: auto;
+    transition: transform 0.3s, color 0.3s;
+}
+
+
+
+/* FOOTER - fixed at bottom */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 100px;
+    margin-bottom: 0%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+    nav a {
+        margin-bottom: 10px;
+    }
+}

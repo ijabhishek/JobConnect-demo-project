@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url("/images/confirmbg.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+header {
+    background-color: #004080;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header h1 {
+    margin: 0;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+.confirmation-container {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 400px;
+}
+
+.confirmation-container h2 {
+    color: #28a745;
+    margin-bottom: 15px;
+}
+
+.confirmation-container p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.confirmation-container a {
+    text-decoration: none;
+    background: #007bff;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    transition: background 0.3s;
+    display: inline-block;
+}
+
+.confirmation-container a:hover {
+    background: #0056b3;
+}
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
